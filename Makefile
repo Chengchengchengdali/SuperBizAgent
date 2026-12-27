@@ -245,7 +245,7 @@ stop-monitor:
 		rm -f mcp_monitor.pid; \
 	else \
 		echo "$(YELLOW)⚠️  未找到 mcp_monitor.pid 文件$(NC)"; \
-		pkill -f "mcp_servers/monitor_server.py" 2>/dev/null && \
+		pkill -f "[m]cp_servers/monitor_server.py" 2>/dev/null && \
 			echo "$(GREEN)✅ 已停止所有 Monitor MCP 进程$(NC)" || \
 			echo "$(YELLOW)⚠️  没有运行中的 Monitor MCP 进程$(NC)"; \
 	fi
@@ -350,7 +350,7 @@ stop-cls:
 		rm -f mcp_cls.pid; \
 	else \
 		echo "$(YELLOW)⚠️  未找到 mcp_cls.pid 文件$(NC)"; \
-		pkill -f "mcp_servers/cls_server.py" 2>/dev/null && \
+		pkill -f "[m]cp_servers/cls_server.py" 2>/dev/null && \
 			echo "$(GREEN)✅ 已停止所有 CLS MCP 进程$(NC)" || \
 			echo "$(YELLOW)⚠️  没有运行中的 CLS MCP 进程$(NC)"; \
 	fi
@@ -369,7 +369,7 @@ stop-api:
 		rm -f server.pid; \
 	else \
 		echo "$(YELLOW)⚠️  未找到 server.pid 文件$(NC)"; \
-		pkill -f "uvicorn app.main:app" 2>/dev/null && \
+		pkill -f "[u]vicorn app.main:app" 2>/dev/null && \
 			echo "$(GREEN)✅ 已停止所有 uvicorn 进程$(NC)" || \
 			echo "$(YELLOW)⚠️  没有运行中的 uvicorn 进程$(NC)"; \
 	fi
